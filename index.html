@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PET BC Boutique | Moda, Estética & Loja para Cães e Gatos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Faixa Superior -->
+    <div class="top-banner">
+        <div class="container banner-inner">
+            <span><i class="fas fa-crown"></i> Coleção Boutique para Cães & Gatos • Atendimento Exclusivo</span>
+            <span><i class="fab fa-whatsapp"></i> (47) 99999-9999</span>
+        </div>
+    </div>
+
+    <!-- Cabeçalho -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#inicio" class="logo-link">
+                <img src="petbcboutique.jpg" alt="Logo PET BC Boutique" class="logo-img">
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#inicio">Início</a>
+                <a href="#boutique">A Boutique</a>
+                <a href="#servicos">Estética & Banho</a>
+                <a href="#loja">Loja Online</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#agendar" class="btn-outline-gold">Agendar</a>
+                <button class="cart-btn" id="openCartBtn" aria-label="Abrir Carrinho">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Principal (Hero) -->
+    <section id="inicio" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="eyebrow"><i class="fas fa-crown"></i> PET BC BOUTIQUE</span>
+                <h1>Estilo, conforto e cuidado dignos da <span>realeza pet</span></h1>
+                <p>Na <strong>PET BC Boutique</strong>, cada detalhe é pensado para cães e gatos que merecem exclusividade: roupas, acessórios sofisticados, camas macias, nutrição selecionada e estética de alto padrão.</p>
+                <div class="hero-actions">
+                    <a href="#loja" class="btn btn-gold"><i class="fas fa-store"></i> Explorar Loja</a>
+                    <a href="#agendar" class="btn btn-dark"><i class="fas fa-calendar-check"></i> Agendar Estética</a>
+                </div>
+                <div class="hero-highlights">
+                    <div>
+                        <strong>Cães & Gatos</strong>
+                        <span>Curadoria especializada</span>
+                    </div>
+                    <span class="sep"></span>
+                    <div>
+                        <strong>Linha Boutique</strong>
+                        <span>Tecidos leves e elegantes</span>
+                    </div>
+                    <span class="sep"></span>
+                    <div>
+                        <strong>Entrega Ágil</strong>
+                        <span>Peça direto pelo WhatsApp</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-media">
+                <div class="hero-img-card">
+                    <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80" alt="Gato elegante em ambiente acolhedor">
+                </div>
+                <div class="floating-badge">
+                    <i class="fas fa-paw"></i>
+                    <div>
+                        <strong>Cuidado Premium</strong>
+                        <span>Carinho e sofisticação diária</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre a Boutique -->
+    <section id="boutique" class="about">
+        <div class="container about-grid">
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=800&q=80" alt="Cachorro feliz com coleira e estilo">
+            </div>
+            <div class="about-text">
+                <span class="eyebrow">SOBRE NÓS</span>
+                <h2>Uma boutique feita para quem ama seu pet de verdade</h2>
+                <p>A <strong>PET BC Boutique</strong> nasceu com o propósito de unir elegância, saúde e bem-estar no dia a dia de cães e gatos. Selecionamos peças confortáveis, brinquedos seguros e cosméticos delicados que respeitam a pele e o conforto do seu companheiro.</p>
+                <ul class="check-list">
+                    <li><i class="fas fa-check-circle"></i> Acessórios com acabamento de qualidade e costuras seguras</li>
+                    <li><i class="fas fa-check-circle"></i> Atendimento atencioso e personalizado para cada pet</li>
+                    <li><i class="fas fa-check-circle"></i> Produtos ideais para passeios, descanso e mimos especiais</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços de Estética e Banho -->
+    <section id="servicos" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">ESTÉTICA & BEM-ESTAR</span>
+                <h2>Serviços da Boutique</h2>
+                <p>Banho, tosa e cuidados especiais com foco em suavidade e apresentação impecável</p>
+            </div>
+
+            <div class="services-grid">
+                <article class="service-card">
+                    <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=600&q=80" alt="Banho Boutique">
+                    <div class="service-body">
+                        <h3>Banho Boutique</h3>
+                        <p>Banho relaxante com água morna, shampoos suaves, secagem cuidadosa, limpeza de ouvidos e unhas.</p>
+                        <div class="service-meta">
+                            <span class="price">A partir de R$ 60,00</span>
+                            <button class="btn-small" onclick="prepararAgendamento('Banho Boutique')">Agendar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <img src="https://images.unsplash.com/photo-1591946614720-90a587da4a36?auto=format&fit=crop&w=600&q=80" alt="Tosa Estilizada e Higiênica">
+                    <div class="service-body">
+                        <h3>Tosa Estilizada & Higiênica</h3>
+                        <p>Tosa anatômica ou na tesoura valorizando o caimento da pelagem, com finalização perfumada.</p>
+                        <div class="service-meta">
+                            <span class="price">A partir de R$ 85,00</span>
+                            <button class="btn-small" onclick="prepararAgendamento('Tosa Estilizada & Higiênica')">Agendar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=600&q=80" alt="Day Spa & Hidratação">
+                    <div class="service-body">
+                        <h3>Day Spa & Hidratação</h3>
+                        <p>Nutrição profunda dos fios com ativos hidratantes para devolver brilho, maciez e leveza.</p>
+                        <div class="service-meta">
+                            <span class="price">A partir de R$ 95,00</span>
+                            <button class="btn-small" onclick="prepararAgendamento('Day Spa & Hidratação')">Agendar</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Loja Online -->
+    <section id="loja" class="shop">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">LOJA ONLINE</span>
+                <h2>Destaques da PET BC Boutique</h2>
+                <p>Filtre por categoria ou pesquise o mimo ideal para o seu cão ou gato</p>
+            </div>
+
+            <div class="shop-toolbar">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-category="todos">Todos</button>
+                    <button class="filter-btn" data-category="roupas-acessorios">Roupas & Acessórios</button>
+                    <button class="filter-btn" data-category="camas-conforto">Camas & Conforto</button>
+                    <button class="filter-btn" data-category="brinquedos">Brinquedos</button>
+                    <button class="filter-btn" data-category="nutricao-higiene">Nutrição & Higiene</button>
+                </div>
+
+                <div class="search-wrap">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchProduct" placeholder="Buscar na loja...">
+                </div>
+            </div>
+
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+    </section>
+
+    <!-- Agendamento Rápido -->
+    <section id="agendar" class="booking-section">
+        <div class="container">
+            <div class="booking-box">
+                <div class="booking-copy">
+                    <span class="eyebrow">AGENDAMENTO</span>
+                    <h2>Reserve um horário para o seu pet</h2>
+                    <p>Escolha o serviço, informe a data desejada e envie sua solicitação direto para o WhatsApp da PET BC Boutique.</p>
+                </div>
+
+                <form id="bookingForm" class="booking-form">
+                    <input type="text" id="tutorName" placeholder="Seu nome" required>
+                    <input type="text" id="petInfo" placeholder="Nome e espécie/raça do pet" required>
+                    <select id="serviceOption" required>
+                        <option value="Banho Boutique">Banho Boutique</option>
+                        <option value="Tosa Estilizada & Higiênica">Tosa Estilizada & Higiênica</option>
+                        <option value="Day Spa & Hidratação">Day Spa & Hidratação</option>
+                    </select>
+                    <input type="date" id="serviceDate" required>
+                    <button type="submit" class="btn btn-gold full-btn">
+                        <i class="fab fa-whatsapp"></i> Agendar pelo WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer id="contato" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <img src="petbcboutique.jpg" alt="PET BC Boutique" class="footer-logo">
+                <p>Moda, estética e cuidados especiais para cães e gatos com o charme e a dedicação da PET BC Boutique.</p>
+                <div class="socials">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#boutique">A Boutique</a></li>
+                    <li><a href="#servicos">Estética & Banho</a></li>
+                    <li><a href="#loja">Loja Online</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Contato</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Av. Brasil, 890 - Centro</p>
+                <p><i class="fas fa-phone"></i> (47) 99999-9999</p>
+                <p><i class="fas fa-clock"></i> Seg a Sáb: 09h00 às 19h00</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 PET BC Boutique. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Carrinho Lateral -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-bag"></i> Sua Sacola</h3>
+            <button id="closeCartBtn" class="close-cart" aria-label="Fechar carrinho">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <div class="cart-items" id="cartItems"></div>
+
+        <div class="cart-footer">
+            <div class="cart-inputs">
+                <input type="text" id="buyerName" placeholder="Seu nome completo" required>
+                <input type="text" id="buyerAddress" placeholder="Endereço de entrega ou 'Retirar na boutique'" required>
+                <select id="buyerPayment">
+                    <option value="PIX">Pagamento via PIX</option>
+                    <option value="Cartão">Cartão de Crédito/Débito</option>
+                    <option value="Dinheiro">Dinheiro</option>
+                </select>
+            </div>
+            <div class="cart-total-row">
+                <span>Total:</span>
+                <strong id="cartTotal">R$ 0,00</strong>
+            </div>
+            <button id="checkoutBtn" class="btn btn-whatsapp full-btn">
+                <i class="fab fa-whatsapp"></i> Finalizar Pedido no WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <!-- Notificação Toast -->
+    <div id="toast" class="toast">Produto adicionado à sacola!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
